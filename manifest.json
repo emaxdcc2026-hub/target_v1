@@ -1,8 +1,8 @@
 {
   "name": "Samsung Daily Sales Tally & Incentive Tracker",
   "short_name": "Samsung Tally",
-  "description": "Mobile-first Samsung daily sales tally, group target pacing, and tiered percentage incentive tracker.",
-  "id": "./",
+  "description": "Mobile-first PWA for Samsung daily sales tallying, group target pacing, 31-day MTD tracking, and tiered percentage incentives.",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -21,37 +21,25 @@
   "prefer_related_applications": false,
   "icons": [
     {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "./icon-450x68.png",
-      "sizes": "450x68",
-      "type": "image/png",
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
       "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
+      "purpose": "maskable"
     }
   ],
   "screenshots": [
     {
-      "src": "./screenshot-mobile.png",
-      "sizes": "1080x1920",
-      "type": "image/png",
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "form_factor": "narrow",
-      "label": "Samsung Daily Sales Tally Dashboard"
+      "label": "Samsung Daily Sales Tally App Badge"
     }
   ]
 }
